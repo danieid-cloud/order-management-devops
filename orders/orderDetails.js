@@ -1,9 +1,8 @@
 function order(orderId) {
-    /**Here comes orde details code logic */
     console.info('Order ID = '+orderId);
-    /**get order infos */
+    /**get order information */
     fetch(orderId)
         .then(result)
         .catch(error)
-        .finally();
+        .finally()
 }
